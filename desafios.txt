@@ -1,0 +1,155 @@
+Aqui vai **outro desafio**, um pouco diferente e muito usado para treinar **DOM, eventos e CSS**. 🚀
+
+---
+
+# 🎯 Desafio: **Gerador de Cores Aleatórias**
+
+Você vai criar uma página que **gera cores aleatórias** e muda o fundo da tela.
+
+---
+
+# 🧠 Objetivo
+
+Quando o usuário clicar em um botão:
+
+* o **background da página muda de cor**
+* aparece o **código da cor na tela**
+
+Exemplo:
+
+```
+Cor atual: #3FA9F5
+```
+
+---
+
+# 📋 Estrutura esperada
+
+## HTML
+
+A página deve ter:
+
+* um título ---
+* um texto mostrando o código da cor ---
+* um botão para gerar nova cor 
+
+Exemplo de estrutura:
+
+```html
+<h1>Gerador de Cores</h1>
+
+<p id="cor">#FFFFFF</p>
+
+<button id="gerar">Gerar cor</button>
+```
+
+---
+
+# 🎨 CSS (desafio de estilo)
+
+Deixe a página bonita:
+
+* conteúdo **centralizado**
+* fonte grande
+* botão estilizado
+* transição suave de cor
+
+Dica:
+
+```css
+transition: background 0.5s;
+```
+
+---
+
+# ⚙️ JavaScript
+
+Quando clicar no botão:
+
+1️⃣ gerar uma **cor hexadecimal aleatória**
+
+Exemplo de cor:
+
+```
+#A3F9C1
+```
+
+2️⃣ mudar o fundo da página
+
+```javascript
+document.body.style.backgroundColor
+```
+
+3️⃣ atualizar o texto com o código da cor
+
+---
+
+# 💡 Dica para gerar cor aleatória
+
+Você pode usar:
+
+```javascript
+Math.random()
+```
+
+ou criar manualmente com:
+
+```
+0123456789ABCDEF
+```
+
+---
+
+# ⭐ Desafios extras (para evoluir)
+
+### Nível 2
+
+Adicionar botão **Copiar cor**.
+
+---
+
+### Nível 3
+
+Mostrar também a cor em **RGB**.
+
+Exemplo:
+
+```
+HEX: #34A2FF
+RGB: rgb(52,162,255)
+```
+
+---
+
+### Nível 4
+
+Gerar **paleta de cores (5 cores)**.
+
+Exemplo:
+
+```
+#FF5733
+#33FF57
+#3357FF
+#F1C40F
+#9B59B6
+```
+
+---
+
+# 🏆 O que você treina nesse desafio
+
+* DOM
+* eventos
+* funções
+* Math.random
+* manipulação de estilo
+* CSS interativo
+
+---
+
+✅ Se quiser, posso também te passar:
+
+* **5 desafios progressivos de JavaScript (nível iniciante → avançado)**
+* **3 projetos que empresas usam em entrevistas**
+* **um desafio estilo Frontend Mentor (nível profissional)**.
